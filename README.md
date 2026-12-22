@@ -1,6 +1,6 @@
-# L227 VHDL Deneyleri
+# ELE227 VHDL Deneyleri
 
-L227 dersinin pre çalışmaları (Vivado, VHDL).
+ELE227 dersinin pre çalışmaları (Vivado, VHDL).
 
 | Deney | Konu |
 |---|---|
